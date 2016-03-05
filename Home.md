@@ -1,4 +1,5 @@
 An offline map visualizer for Kibana 4.4 based on jVector Map.
+Maps provided by: http://jvectormap.com/ are not free of charge for commercial products.
 
 # Visualization picker
 
