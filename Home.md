@@ -1,6 +1,6 @@
 An offline map visualizer for Kibana 4.4 based on jVector Map.<br/>
 Maps provided by: http://jvectormap.com/ are not free of charge for commercial products.<br/>
-Many thanks to Tim Roes for his brilliant Kibana tutorials.
+Many thanks to Tim Roes for his brilliant [Kibana Tutorials](https://www.timroes.de/2015/02/07/kibana-4-tutorial-part-1-introduction/).
 
 # Visualization picker
 
