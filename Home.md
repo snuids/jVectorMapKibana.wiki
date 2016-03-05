@@ -6,7 +6,7 @@ An offline map visualizer for Kibana 4.4 based on jVector Map.
 
 # Visualization
 
-![](http://www.pi2s.be/Kibana/kib2.jpg)
+![](http://www.pi2s.be/Kibana/kib2a.jpg)
 
 # Visualization Customization
 
