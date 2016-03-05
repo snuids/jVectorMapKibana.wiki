@@ -13,4 +13,4 @@ Thanks also to Dave Troy for the [geohash routines](https://github.com/davetroy/
 
 # Visualization Customization
 
-![](http://www.pi2s.be/Kibana/kib3.jpg)
+![](http://www.pi2s.be/Kibana/kib3a.jpg)
